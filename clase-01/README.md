@@ -39,3 +39,9 @@ git status
 
 * untracked -> El archivo existe, git sabe que existe pero no le esta dando seguimiento.
 
+## Ver historial de commits (Historia del repositorio)
+
+```sh
+git log # larga
+git log --oneline # corta
+```
