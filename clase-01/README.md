@@ -38,6 +38,8 @@ git status
 ## Los archivos pueden estar en varios estado dentro del proyecto
 
 * untracked -> El archivo existe, git sabe que existe pero no le esta dando seguimiento.
+* modified -> Los cambios dentro del archivo difiere de los cambios del archivo en local repo.
+* staged -> Los cambios dentro del archivo estan confirmandos para ser un commit.
 
 ## Ver historial de commits (Historia del repositorio)
 
