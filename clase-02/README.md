@@ -43,3 +43,7 @@ git diff main #Estando en feature/branches
 * Conflicto -> Git no puede saber que cambios son lo que quiero dejar y entra en conflicto. Manualmente.
 El desarrollador o desarrolladores tienen que ayudar a git a resolver el conflicto.
 
+# Herramientas visuales para trabajar con git
+
+* github desktop -> 
+* GitKraken ->
